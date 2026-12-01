@@ -3,7 +3,7 @@
 import re, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 IMAGES = {
-    "LOGO": "logo_biu_v2.png", "FMW": "fm_white.png", "FMT": "fm_teal.png", "FARM": "farm_warm.jpg",
+    "LOGO": "logo_biu_v3.png", "FMW": "fm_white.png", "FMT": "fm_teal.png", "FARM": "farm_warm.jpg",
     "HEN": "hen_v2.jpg", "PACK": "pack.jpg", "LEGS": "thigh_boneless.jpg", "WHOLE": "whole_bag_v3.jpg",
     "FILLET": "fillet.jpg", "WING": "wing_v2.jpg", "BONE": "bonebreast.jpg", "SCHN": "schnitzel.jpg",
     "SAUS": "boil_v2.jpg", "PHAM": "pork_ham.jpg", "PNECK": "pork_neck2.jpg", "STICKS": "sticks.jpg",
