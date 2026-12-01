@@ -4,7 +4,7 @@ import re, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 IMAGES = {
     "LOGO": "logo_lat.png", "FMW": "fm_white.png", "FMT": "fm_teal.png", "FARM": "farm_warm.jpg",
-    "HEN": "hen.jpg", "PACK": "pack_framed.jpg", "LEGS": "thigh_boneless.jpg", "WHOLE": "whole_framed.jpg",
+    "HEN": "hen_v2.jpg", "PACK": "pack_framed.jpg", "LEGS": "thigh_boneless.jpg", "WHOLE": "whole_framed.jpg",
     "FILLET": "fillet.jpg", "WING": "wing_v2.jpg", "BONE": "bonebreast.jpg", "SCHN": "schnitzel.jpg",
     "SAUS": "boil_v2.jpg", "PHAM": "pork_ham.jpg", "PNECK": "pork_neck2.jpg", "STICKS": "sticks.jpg",
     "FRY": "fry_v2.jpg", "PFAT": "pork_fat.jpg", "NUG": "nuggets2.jpg", "CUT": "cutlet.jpg", "DRUM": "drumstick2.jpg", "PRIB": "pork_ribs_v2.jpg", "PMAT": "pork_matter_v3.jpg", "SPEC": "saus_special.jpg", "LEGQ": "leg_quarter.jpg", "LGMG": "lg_mg.png", "LGZOVQ": "lg_zovq.png", "LGTITAN": "lg_titan.png", "LGINESSA": "lg_inessa.png", "LGCARR": "lg_carrefour.png", "HS1": "hs1.jpg", "HS2": "hs2.jpg", "HS3": "hs3.jpg", "HS4": "hs4.jpg", "HS5": "hs5.jpg", "SMOK": "smoked_breast.jpg", "MOOD1": "mood1.jpg", "MOOD2": "mood2.jpg", "MOOD3": "mood3.jpg", "MOOD4": "mood4.jpg", "MOOD5": "mood5.jpg", "MOOD6": "mood6.jpg", "SMLEG": "smoked_leg.jpg", "SMSTK": "smoked_sticks.jpg",
