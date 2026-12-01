@@ -7,7 +7,7 @@ IMAGES = {
     "HEN": "hen_v2.jpg", "PACK": "pack.jpg", "LEGS": "thigh_boneless.jpg", "WHOLE": "whole_bag_v3.jpg",
     "FILLET": "fillet.jpg", "WING": "wing_v2.jpg", "BONE": "bonebreast.jpg", "SCHN": "schnitzel.jpg",
     "SAUS": "boil_v2.jpg", "PHAM": "pork_ham_v2.jpg", "PNECK": "pork_neck2.jpg", "STICKS": "sticks.jpg",
-    "FRY": "fry_v2.jpg", "PFAT": "pork_fat.jpg", "NUG": "nuggets2.jpg", "CUT": "cutlet.jpg", "DRUM": "drumstick2.jpg", "PRIB": "pork_ribs_v5.jpg", "PMAT": "pork_matter_v3.jpg", "SPEC": "saus_special.jpg", "LEGQ": "leg_quarter.jpg", "LGMG": "lg_mg.png", "LGZOVQ": "lg_zovq.png", "LGTITAN": "lg_titan.png", "LGINESSA": "lg_inessa.png", "LGCARR": "lg_carrefour.png", "SMOK": "smoked_breast.jpg", "MOOD1": "mood1.jpg", "MOOD2": "mood2.jpg", "MOOD3": "mood3.jpg", "MOOD4": "mood4.jpg", "MOOD5": "mood5.jpg", "MOOD6": "mood6.jpg", "SMLEG": "smoked_leg.jpg", "SMSTK": "smoked_sticks.jpg",
+    "FRY": "fry_v2.jpg", "PFAT": "pork_fat.jpg", "NUG": "nuggets2.jpg", "CUT": "cutlet.jpg", "DRUM": "drumstick2.jpg", "PRIB": "pork_ribs_v5.jpg", "PMAT": "pork_matter_v3.jpg", "SPEC": "saus_special.jpg", "LEGQ": "leg_quarter.jpg", "LGMG": "lg_mg.png", "LGZOVQ": "lg_zovq.png", "LGTITAN": "lg_titan.png", "LGINESSA": "lg_inessa.png", "LGCHERK": "lg_cherk.png", "LGMIRAT": "lg_mirat.png", "LGMDVOR": "lg_mdvor.png", "LGRES": "lg_resurs.png", "LGCARR": "lg_carrefour.png", "SMOK": "smoked_breast.jpg", "MOOD1": "mood1.jpg", "MOOD2": "mood2.jpg", "MOOD3": "mood3.jpg", "MOOD4": "mood4.jpg", "MOOD5": "mood5.jpg", "MOOD6": "mood6.jpg", "SMLEG": "smoked_leg.jpg", "SMSTK": "smoked_sticks.jpg",
 }
 html = (ROOT / "src/template.html").read_text(encoding="utf-8")
 for key, name in IMAGES.items():
